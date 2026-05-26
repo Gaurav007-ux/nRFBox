@@ -3,9 +3,9 @@
    https://github.com/cifertech/nrfbox
    ________________________________________ */
 
-#include "icon.h"
-#include "setting.h"
-#include "config.h"
+#include "src/core/icon.h"
+#include "src/core/setting.h"
+#include "src/core/config.h"
 
 extern uint8_t oledBrightness;
 

@@ -1,4 +1,9 @@
-#include "config.h"
+/* ____________________________
+   This software is licensed under the MIT License:
+   https://github.com/cifertech/nrfbox
+   ________________________________________ */
+
+#include "../core/config.h"
 
 // XBM format LSB-first
 const unsigned char icon_temp_up[] PROGMEM = {

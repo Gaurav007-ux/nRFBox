@@ -3,8 +3,8 @@
    https://github.com/cifertech/nrfbox
    ________________________________________ */
 
-#include "config.h"
-#include "icon.h"
+#include "../core/config.h"
+#include "../core/icon.h"
 
 namespace IrBlaster {
 

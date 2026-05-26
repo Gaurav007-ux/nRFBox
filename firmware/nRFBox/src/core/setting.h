@@ -23,8 +23,8 @@ void flash(int numberOfFlashes, const std::vector<std::string>& colors, const st
 
 extern Adafruit_SSD1306 display;
 
-bool ledActive = false;
-uint8_t oledBrightness = 100;
+extern bool ledActive;
+extern uint8_t oledBrightness;
 
 extern RF24 RadioA;
 extern RF24 RadioB;

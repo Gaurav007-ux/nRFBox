@@ -295,21 +295,34 @@ The main menu displays a **3×2 icon grid** with scrollbar:
 
 ```
 nRFBox/
-├── nRFBox.ino          # Main Arduino sketch — menu system, navigation, boot
-├── config.h            # Pin definitions, library includes, namespace declarations
-├── setting.h           # Shared declarations, radio/LED/display function prototypes
-├── setting.cpp         # Radio init, LED control, EEPROM, settings menu, firmware update
-├── icon.h              # XBM bitmap icons for menu and UI elements
-├── bluetooth.cpp       # BLE Jammer, BLE Scan, Sour Apple, BLE Spoofer
-├── wifi.cpp            # WiFi Scan, WiFi Deauther
-├── ism.cpp             # Spectrum Analyzer, Scanner, WLAN Jammer, Proto Kill
-├── ir_blaster.cpp      # IR Blaster (multi-protocol TV power-off)
-├── lg_ac.cpp           # LG AC Remote (IR control)
-├── neopixel.cpp        # LED control (Red/Green status indicators)
-├── Images/             # Device photos
-├── Schematic/          # Wiring diagrams
-├── LICENSE             # MIT License
-└── README.md           # This file
+├── firmware/
+│   └── nRFBox/
+│       ├── nRFBox.ino      # Main sketch — menu, navigation, boot
+│       └── src/
+│           ├── core/
+│           │   ├── config.h        # Pins, library includes, namespaces
+│           │   ├── icon.h          # XBM bitmap UI assets
+│           │   ├── led_control.cpp # LED status lights (replaces neopixel.cpp)
+│           │   ├── setting.h       # Shared variable declarations (extern)
+│           │   └── setting.cpp     # Radio, EEPROM, settings, FW updates
+│           └── features/
+│               ├── ble_jammer.cpp  # BLE & BT Classic jammer
+│               ├── ble_scan.cpp    # BLE device scanner
+│               ├── ble_spoofer.cpp # Spoofing 21 BLE device profiles
+│               ├── sour_apple.cpp  # Apple Proximity flood attack
+│               ├── wifi_scan.cpp   # Active WiFi network scanner
+│               ├── wifi_deauther.cpp # WiFi Raw 802.11 frame deauth jammer
+│               ├── spectrum_analyzer.cpp # 2.4 GHz spectrum analyzer
+│               ├── spectrum_scanner.cpp  # 2.4 GHz RF channels scanner
+│               ├── wlan_jammer.cpp # WLAN simultaneous multi-radio jammer
+│               ├── proto_kill.cpp  # Hopping protocol-specific broadband jammer
+│               ├── ir_blaster.cpp  # IR Blaster (multi-protocol TV power-off)
+│               └── lg_ac_remote.cpp # LG Air Conditioner AC remote
+├── hardware/
+│   ├── images/             # Device photos
+│   └── schematic/          # Wiring diagrams and schematics
+├── LICENSE                 # MIT License
+└── README.md               # This file
 ```
 
 ---
